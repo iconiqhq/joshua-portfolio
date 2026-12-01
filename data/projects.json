@@ -137,7 +137,8 @@
       "industry": "Web3 Game",
       "bio": "A Meme 3.0 ecosystem that bridges gaming and onchain utility for Meme IPs. Capture. Collect. Battle. Socialise. Earn. ",
       "brandColor": "#41BDFE",
-      "status": "active",
+      "status": "past",
+      "managedTo": "Sept 2026",
       "logo": "assets/images/brands/realgo.png",
       "banner": "assets/images/brands/banners/realgo.jpg",
       "lastUpdated": "2026-05",
@@ -250,6 +251,36 @@
           "video": "assets/videos/analytics/salmo-tiktok.mp4"
         }
       ]
+    },
+    {
+      "id": "selaverse",
+      "brandName": "Selaverse",
+      "industry": "Inspirational / Christian",
+      "bio": "Faith-inspired art and encouragement. ✝️",
+      "brandColor": "#6FA8A8",
+      "status": "active",
+      "logo": "assets/images/brands/selaverse.png",
+      "banner": "assets/images/brands/banners/selaverse.png",
+      "lastUpdated": "2026-11",
+      "platforms": [
+        {
+          "name": "Facebook",
+          "icon": "facebook",
+          "url": "https://www.facebook.com/selaverse.official/",
+          "socialBlade": null,
+          "currentFollowers": 4600,
+          "chartLabels": [],
+          "chartData": []
+        }
+      ],
+      "analytics": [
+        {
+          "platform": "Facebook",
+          "icon": "facebook",
+          "video": "assets/videos/analytics/selaverse-fb.mp4"
+        }
+      ],
+      "analyticsDescription": "A faith art page built around pause-and-reflect moments. Grown from scratch — just 200 followers to 4,600 on Facebook in a single month. Proof that a clear message and consistent, meaningful visuals build a community fast."
     },
     {
       "id": "spincredible",
